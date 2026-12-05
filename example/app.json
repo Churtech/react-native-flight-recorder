@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Flight Recorder Example",
+    "slug": "flight-recorder-example",
+    "version": "1.2.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#121212"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

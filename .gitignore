@@ -1,0 +1,9 @@
+node_modules/
+example/node_modules/
+example/.expo/
+dist/
+coverage/
+.DS_Store
+*.log
+.env
+.env.*
